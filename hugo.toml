@@ -1,0 +1,8 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'TransitLite: Smart Airport Transfers'
+theme = "ananke"
+[params]
+  mainSections = ["routes"]
+  description = "Compare public transit vs. rideshares for hundreds of major airports. Save time, save money, and avoid the tourist traps."
+  showReadingTime = false

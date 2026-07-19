@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>TransitLite: Smart Airport Transfers</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="Compare public transit vs. rideshares for hundreds of major airports. Save time, save money, and avoid the tourist traps.">
+    <meta name="generator" content="Hugo 0.162.1">
+    
+    
+    
+      <meta name="robots" content="noindex, nofollow">
+    
+    
+
+    <link rel="stylesheet" href="/ananke/css/main.css">
+    <script>
+  (function () {
+    "use strict";
+
+    
+    
+    function revealButtons() {
+      var buttons = document.querySelectorAll(".code-block .code-copy[hidden]");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].hidden = false;
+      }
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", revealButtons);
+    } else {
+      revealButtons();
+    }
+
+    function flash(button) {
+      var label = button.querySelector(".code-copy-label");
+      var previous = label ? label.textContent : null;
+      button.classList.add("is-copied");
+      if (label) label.textContent = "Copied";
+      window.setTimeout(function () {
+        button.classList.remove("is-copied");
+        if (label && previous !== null) label.textContent = previous;
+      }, 2000);
+    }
+
+    function legacyCopy(text) {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "absolute";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(area);
+      return ok;
+    }
+
+    function copyFrom(button) {
+      var container = button.closest(".code-block");
+      if (!container) return;
+      var pre = container.querySelector("pre");
+      if (!pre) return;
+      var source = pre.querySelector("code") || pre;
+      var text = source.innerText;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () { flash(button); },
+          function () { if (legacyCopy(text)) flash(button); }
+        );
+      } else if (legacyCopy(text)) {
+        flash(button);
+      }
+    }
+
+    document.addEventListener("click", function (event) {
+      var button = event.target.closest(".code-copy");
+      if (button) copyFrom(button);
+    });
+  })();
+</script>
+
+    
+      
+
+    
+
+    
+    
+      <link href="/routes/index.xml" rel="alternate" type="application/rss+xml" title="TransitLite: Smart Airport Transfers" />
+      <link href="/routes/index.xml" rel="feed" type="application/rss+xml" title="TransitLite: Smart Airport Transfers" />
+      
+    
+
+    
+      <link rel="canonical" href="http://localhost:1313/routes/">
+    
+
+    
+    
+    <meta property="og:url" content="http://localhost:1313/routes/">
+	<meta property="og:site_name" content="TransitLite: Smart Airport Transfers">
+	<meta property="og:title" content="Routes">
+	<meta property="og:description" content="Compare public transit vs. rideshares for hundreds of major airports. Save time, save money, and avoid the tourist traps.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="website">
+
+	<meta itemprop="name" content="Routes">
+	<meta itemprop="description" content="Compare public transit vs. rideshares for hundreds of major airports. Save time, save money, and avoid the tourist traps.">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Routes">
+	<meta name="twitter:description" content="Compare public transit vs. rideshares for hundreds of major airports. Save time, save money, and avoid the tourist traps.">
+
+	
+  </head><body class="ma0 avenir bg-near-white development is-section is-section">
+
+  <header>
+    <div class="pb3-m pb6-l bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l center items-center justify-between">
+    <a href="/" class="f3 fw2 hover-white white-90 dib no-underline">
+      
+        TransitLite: Smart Airport Transfers
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+      <div class="ananke-socials"></div>
+
+    </div>
+  </div>
+</nav>
+
+      
+      <div class="tc-l pv3 ph3 ph4-ns">
+        <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
+          Routes
+        </h1>
+        
+      </div>
+    </div>
+  </header>
+
+<main class="pb7" role="main">
+  
+  
+
+  <article class="pa3 pa4-ns nested-copy-line-height">
+    <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy nested-links mid-gray"></section>
+    <section class="flex-ns mt5 flex-wrap justify-around">
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-allegiant-stadium/" class="link black dim">
+        How to Get From LAS to Allegiant Stadium: Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Allegiant Stadium</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-30</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">35 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-allegiant-stadium/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-area15/" class="link black dim">
+        How to Get From LAS to Area15: Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Area15</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-30</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">60 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-area15/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-arts-district/" class="link black dim">
+        How to Get From LAS to Arts District: Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Arts District</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$25-40</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">60 mins</td>
+					<td style="text-align: left">25 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-arts-district/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-central-strip-e.g.-bellagio-caesars-palace/" class="link black dim">
+        How to Get From LAS to Central Strip (e.g., Bellagio, Caesars Palace): Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Central Strip (e.g., Bellagio, Caesars Palace)</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-30</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">50 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-central-strip-e.g.-bellagio-caesars-palace/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-downtown-las-vegas-fremont-street-experience/" class="link black dim">
+        How to Get From LAS to Downtown Las Vegas (Fremont Street Experience): Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Downtown Las Vegas (Fremont Street Experience)</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$30-45</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">45 mins</td>
+					<td style="text-align: left">25 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-downtown-las-vegas-fremont-street-experience/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-las-vegas-convention-center-lvcc/" class="link black dim">
+        How to Get From LAS to Las Vegas Convention Center (LVCC): Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>Las Vegas Convention Center (LVCC)</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-35</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">55 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-las-vegas-convention-center-lvcc/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-north-strip-e.g.-resorts-world-circus-circus/" class="link black dim">
+        How to Get From LAS to North Strip (e.g., Resorts World, Circus Circus): Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>North Strip (e.g., Resorts World, Circus Circus)</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$25-35</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">60 mins</td>
+					<td style="text-align: left">25 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-north-strip-e.g.-resorts-world-circus-circus/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-south-strip-e.g.-mandalay-bay-luxor/" class="link black dim">
+        How to Get From LAS to South Strip (e.g., Mandalay Bay, Luxor): Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>South Strip (e.g., Mandalay Bay, Luxor)</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$15-25</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">35 mins</td>
+					<td style="text-align: left">15 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-south-strip-e.g.-mandalay-bay-luxor/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-t-mobile-arena/" class="link black dim">
+        How to Get From LAS to T-Mobile Arena: Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>T-Mobile Arena</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-30</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">45 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-t-mobile-arena/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+        <div class="w-100 w-30-l mb4 relative bg-white">
+          
+<div class="w-100 mb4 nested-copy-line-height relative bg-white">
+  <div class="mb3 pa4 gray overflow-hidden bg-white">
+    <span class="f6 db">Routes</span>
+    
+    <h1 class="f3 near-black">
+      <a href="/routes/las-to-the-linq-promenade---high-roller/" class="link black dim">
+        How to Get From LAS to The LINQ Promenade / High Roller: Cost, Time, and Best Options
+      </a>
+    </h1>
+    <div class="nested-links f5 lh-copy nested-copy-line-height">
+      <p>If you just landed at <strong>LAS</strong> and are heading to <strong>The LINQ Promenade / High Roller</strong>, you have two primary options: public transportation or a rideshare/taxi. Here is the exact breakdown to help you choose the best route based on your budget, time, and luggage.</p>
+<h2 id="route-comparison-at-a-glance">Route Comparison at a Glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Factor</th>
+					<th style="text-align: left">Public Transit</th>
+					<th style="text-align: left">Rideshare / Taxi</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Cost</strong></td>
+					<td style="text-align: left">$4 (2-hour pass)</td>
+					<td style="text-align: left">$20-30</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Time</strong></td>
+					<td style="text-align: left">50 mins</td>
+					<td style="text-align: left">20 mins</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Walking Required</strong></td>
+					<td style="text-align: left">7 mins</td>
+					<td style="text-align: left">Minimal</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="the-verdict--smart-recommendations">The Verdict &amp; Smart Recommendations</h2>
+<p>🚶 <strong>Easy Walk:</strong> Once you exit the transit station, it&rsquo;s only a quick 7-minute walk to the heart of the neighborhood.</p>
+    </div>
+    <a href="/routes/las-to-the-linq-promenade---high-roller/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+  </div>
+</div>
+
+        </div>
+      
+    </section>
+    
+		<ul class="pagination pagination-default">
+			<li class="page-item">
+				<a href="/routes/" aria-label="First" class="page-link" role="button"><span aria-hidden="true">&laquo;&laquo;</span></a>
+			</li>
+		<li class="page-item">
+			<a href="/routes/page/5/" aria-label="Previous" class="page-link" role="button"><span aria-hidden="true">&laquo;</span></a>
+		</li>
+			<li class="page-item">
+				<a href="/routes/page/4/" aria-label="Page 4" class="page-link" role="button">4</a>
+			</li>
+			<li class="page-item">
+				<a href="/routes/page/5/" aria-label="Page 5" class="page-link" role="button">5</a>
+			</li>
+			<li class="page-item active">
+				<a aria-current="page" aria-label="Page 6" class="page-link" role="button">6</a>
+			</li>
+			<li class="page-item">
+				<a href="/routes/page/7/" aria-label="Page 7" class="page-link" role="button">7</a>
+			</li>
+			<li class="page-item">
+				<a href="/routes/page/8/" aria-label="Page 8" class="page-link" role="button">8</a>
+			</li>
+		<li class="page-item">
+			<a href="/routes/page/7/" aria-label="Next" class="page-link" role="button"><span aria-hidden="true">&raquo;</span></a>
+		</li>
+			<li class="page-item">
+				<a href="/routes/page/11/" aria-label="Last" class="page-link" role="button"><span aria-hidden="true">&raquo;&raquo;</span></a>
+			</li>
+		</ul></article>
+</main><footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="http://localhost:1313/" >
+    &copy;  TransitLite: Smart Airport Transfers 2026 
+  </a>
+    <div><div class="ananke-socials"></div>
+</div>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,1058 @@
+[
+  {
+    "airport_code": "JFK",
+    "city_name": "New York City",
+    "routes": [
+      {
+        "neighborhood_name": "Midtown Manhattan (Times Square/Theater District)",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$65-$85",
+        "rideshare_time_mins": 55,
+        "local_tip": "The E train is direct to Times Square. For a faster but pricier option, take the LIRR from Jamaica to Penn Station."
+      },
+      {
+        "neighborhood_name": "Lower Manhattan (Financial District/Wall Street/9/11 Memorial)",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$65-$85",
+        "rideshare_time_mins": 50,
+        "local_tip": "The A train from Howard Beach is generally the most straightforward subway route to Lower Manhattan."
+      },
+      {
+        "neighborhood_name": "Greenwich Village",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$65-$85",
+        "rideshare_time_mins": 55,
+        "local_tip": "West 4th Street is a central hub in the Village, making it easy to explore on foot or connect to other subway lines."
+      },
+      {
+        "neighborhood_name": "Upper West Side (American Museum of Natural History/Central Park West)",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$70-$90",
+        "rideshare_time_mins": 60,
+        "local_tip": "Consider the LIRR to Penn Station then the 1/2/3 subway for a potentially faster, but slightly more expensive, route."
+      },
+      {
+        "neighborhood_name": "Upper East Side (Metropolitan Museum of Art/Museum Mile)",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$70-$90",
+        "rideshare_time_mins": 60,
+        "local_tip": "The Q train (Second Avenue Subway) offers a modern alternative if you can connect to it, often less crowded."
+      },
+      {
+        "neighborhood_name": "Brooklyn Heights/DUMBO",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$55-$75",
+        "rideshare_time_mins": 45,
+        "local_tip": "Enjoy stunning views of the Manhattan skyline from Brooklyn Bridge Park in DUMBO."
+      },
+      {
+        "neighborhood_name": "Williamsburg, Brooklyn",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-$70",
+        "rideshare_time_mins": 40,
+        "local_tip": "For a quicker, but potentially more expensive, option, take the LIRR from Jamaica to Atlantic Terminal, then transfer to the L train."
+      },
+      {
+        "neighborhood_name": "Long Island City, Queens",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$45-$65",
+        "rideshare_time_mins": 35,
+        "local_tip": "LIC offers fantastic skyline views of Manhattan and is a convenient, often more affordable, base for exploring NYC."
+      },
+      {
+        "neighborhood_name": "Chelsea/Meatpacking District",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$65-$85",
+        "rideshare_time_mins": 50,
+        "local_tip": "Don't miss a stroll along The High Line, an elevated park built on a historic freight rail line."
+      },
+      {
+        "neighborhood_name": "Harlem",
+        "transit_cost": "$11.15",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$70-$90",
+        "rideshare_time_mins": 60,
+        "local_tip": "Harlem is a large neighborhood; confirm which subway line is closest to your specific destination, as the 2/3 lines also serve the area."
+      }
+    ]
+  },
+  {
+    "airport_code": "LAX",
+    "city_name": "Los Angeles",
+    "routes": [
+      {
+        "neighborhood_name": "Santa Monica Pier",
+        "transit_cost": "$4",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 10,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 40,
+        "local_tip": "Enjoy the iconic pier, beach, and 3rd Street Promenade. Consider renting a bike to explore the coastline."
+      },
+      {
+        "neighborhood_name": "Hollywood Walk of Fame",
+        "transit_cost": "$4",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$40-65",
+        "rideshare_time_mins": 55,
+        "local_tip": "Look up for the Hollywood Sign, visit TCL Chinese Theatre, and be mindful of aggressive street performers."
+      },
+      {
+        "neighborhood_name": "Downtown LA (Grand Central Market)",
+        "transit_cost": "$4",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 45,
+        "local_tip": "Explore the market for diverse food options, take the Angels Flight funicular, and visit The Broad museum nearby."
+      },
+      {
+        "neighborhood_name": "Beverly Hills (Rodeo Drive)",
+        "transit_cost": "$4-7",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 10,
+        "rideshare_cost": "$40-60",
+        "rideshare_time_mins": 50,
+        "local_tip": "Window shop on Rodeo Drive, visit the Beverly Wilshire Hotel, and explore the surrounding residential streets for beautiful architecture."
+      },
+      {
+        "neighborhood_name": "Griffith Observatory",
+        "transit_cost": "$4-5",
+        "transit_time_mins": 100,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$45-70",
+        "rideshare_time_mins": 60,
+        "local_tip": "Go for sunset views of the city and the Hollywood Sign. Parking is very limited, so rideshare or the DASH Observatory bus is highly recommended."
+      },
+      {
+        "neighborhood_name": "Venice Beach",
+        "transit_cost": "$5-6",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 10,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 40,
+        "local_tip": "Experience the unique boardwalk culture, street performers, and Muscle Beach. Be aware of your surroundings and keep an eye on your belongings."
+      },
+      {
+        "neighborhood_name": "Universal Studios Hollywood",
+        "transit_cost": "$4",
+        "transit_time_mins": 100,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$45-70",
+        "rideshare_time_mins": 60,
+        "local_tip": "Arrive early to beat the crowds. Consider the Universal Express pass if visiting during peak times for shorter wait times."
+      },
+      {
+        "neighborhood_name": "The Getty Center",
+        "transit_cost": "$6-7",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 45,
+        "local_tip": "Admission is free, but parking is not. Enjoy the art, architecture, and stunning views of the city and ocean."
+      },
+      {
+        "neighborhood_name": "West Hollywood (Sunset Strip)",
+        "transit_cost": "$6-7",
+        "transit_time_mins": 100,
+        "walk_to_transit_mins": 10,
+        "rideshare_cost": "$40-65",
+        "rideshare_time_mins": 55,
+        "local_tip": "Explore the legendary music venues, comedy clubs, and vibrant nightlife. Many spots have dress codes for evening entry."
+      },
+      {
+        "neighborhood_name": "Koreatown",
+        "transit_cost": "$4",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 10,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 45,
+        "local_tip": "Indulge in authentic Korean BBQ, karaoke, and explore the 24-hour spas. It's a great spot for late-night food."
+      }
+    ]
+  },
+  {
+    "airport_code": "ATL",
+    "city_name": "Atlanta",
+    "routes": [
+      {
+        "neighborhood_name": "Downtown Atlanta (Centennial Olympic Park)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 25,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$25-40",
+        "rideshare_time_mins": 20,
+        "local_tip": "MARTA is the easiest and cheapest way to get to Downtown. Most attractions are walkable from Peachtree Center or Five Points stations."
+      },
+      {
+        "neighborhood_name": "Midtown Atlanta (Piedmont Park, High Museum)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 30,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$30-50",
+        "rideshare_time_mins": 25,
+        "local_tip": "Midtown is well-served by MARTA. Get off at Arts Center for the High Museum or Midtown for Piedmont Park and surrounding restaurants."
+      },
+      {
+        "neighborhood_name": "Buckhead (Shopping & Dining District)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$40-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "Buckhead is the furthest north on the MARTA line, but still very accessible. Great for upscale shopping and dining."
+      },
+      {
+        "neighborhood_name": "Old Fourth Ward (MLK Jr. National Historical Park, Ponce City Market)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 8,
+        "rideshare_cost": "$30-50",
+        "rideshare_time_mins": 25,
+        "local_tip": "Take MARTA to North Avenue or Inman Park station, then a short rideshare or walk to explore the BeltLine, Ponce City Market, and MLK Jr. sites."
+      },
+      {
+        "neighborhood_name": "Virginia-Highland (Boutiques & Restaurants)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 8,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 30,
+        "local_tip": "Virginia-Highland is not directly on MARTA. Take MARTA to Midtown or North Ave, then a quick rideshare to enjoy its charming shops and restaurants."
+      },
+      {
+        "neighborhood_name": "Inman Park (Historic Homes, Dining, BeltLine Access)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$30-50",
+        "rideshare_time_mins": 25,
+        "local_tip": "Inman Park is directly on the MARTA Blue/Green line (requires transfer at Five Points). It's a great neighborhood for dining and exploring historic homes, with easy access to the BeltLine."
+      },
+      {
+        "neighborhood_name": "Grant Park (Zoo Atlanta, Oakland Cemetery)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 12,
+        "rideshare_cost": "$30-50",
+        "rideshare_time_mins": 25,
+        "local_tip": "Grant Park is home to Zoo Atlanta and Oakland Cemetery. Take MARTA to Five Points, then a short bus or rideshare to reach these attractions."
+      },
+      {
+        "neighborhood_name": "West Midtown (Design District, Restaurants)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 8,
+        "rideshare_cost": "$30-50",
+        "rideshare_time_mins": 25,
+        "local_tip": "West Midtown is a trendy area for dining and design. Take MARTA to Midtown or North Ave, then a quick rideshare to explore its unique shops and restaurants."
+      },
+      {
+        "neighborhood_name": "East Atlanta Village (Nightlife, Independent Shops)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 12,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 30,
+        "local_tip": "EAV is known for its vibrant nightlife and independent businesses. It's a bit further out; consider MARTA to Inman Park then a short rideshare, especially at night."
+      },
+      {
+        "neighborhood_name": "Decatur (Charming Downtown Square)",
+        "transit_cost": "$2.50 (plus $2 for Breeze Card)",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 30,
+        "local_tip": "Decatur has a charming downtown square with many restaurants and shops, easily accessible via the MARTA Blue/Green line (requires transfer at Five Points)."
+      }
+    ]
+  },
+  {
+    "airport_code": "DFW",
+    "city_name": "Dallas",
+    "routes": [
+      {
+        "neighborhood_name": "Downtown Dallas (Arts District, Klyde Warren Park)",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "The DART Orange Line takes you directly to several downtown stations. From there, many attractions are walkable or a short ride on the free D-Link bus."
+      },
+      {
+        "neighborhood_name": "Uptown Dallas (McKinney Avenue, West Village)",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 85,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "Take the DART Orange Line to a downtown station like St. Paul, then catch the free McKinney Avenue Trolley (M-Line) to explore Uptown's shops and restaurants."
+      },
+      {
+        "neighborhood_name": "Deep Ellum",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "Deep Ellum is easily accessible via the DART Green Line from downtown. It's known for its live music venues, street art, and vibrant nightlife."
+      },
+      {
+        "neighborhood_name": "Bishop Arts District",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 90,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$50-65",
+        "rideshare_time_mins": 40,
+        "local_tip": "From DART's Union Station, hop on the free Dallas Streetcar for a scenic ride across the Trinity River to the charming Bishop Arts District, full of boutiques and eateries."
+      },
+      {
+        "neighborhood_name": "Lower Greenville",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 95,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$50-65",
+        "rideshare_time_mins": 40,
+        "local_tip": "Public transit requires a transfer to a bus from downtown, making rideshare a more direct option for this lively entertainment district."
+      },
+      {
+        "neighborhood_name": "Knox/Henderson",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 90,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "This upscale area is best reached by rideshare from the airport. If using DART, you'll need to transfer to a bus from a downtown station."
+      },
+      {
+        "neighborhood_name": "Dallas World Aquarium",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "The Dallas World Aquarium is a short walk from the DART West End Station, making public transit a convenient and affordable option."
+      },
+      {
+        "neighborhood_name": "Sixth Floor Museum at Dealey Plaza",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "Located right next to the DART West End Station, the Sixth Floor Museum is one of the easiest attractions to reach by public transit from DFW."
+      },
+      {
+        "neighborhood_name": "Dallas Arboretum and Botanical Garden",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 110,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$55-75",
+        "rideshare_time_mins": 50,
+        "local_tip": "While DART can get you close, a bus transfer or rideshare from a DART station is needed. Rideshare is often preferred for direct access to the Arboretum."
+      },
+      {
+        "neighborhood_name": "Fair Park",
+        "transit_cost": "$6 (DART Day Pass)",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 15,
+        "rideshare_cost": "$45-65",
+        "rideshare_time_mins": 40,
+        "local_tip": "Fair Park has its own DART Green Line station, making it very accessible for events or visiting its museums and historical landmarks."
+      }
+    ]
+  },
+  {
+    "airport_code": "DEN",
+    "city_name": "Denver",
+    "routes": [
+      {
+        "neighborhood_name": "Downtown Denver / Union Station",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 42,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 40,
+        "local_tip": "Union Station is the main transit hub, offering connections to light rail and buses throughout the city. It's also a beautiful historic landmark with great dining."
+      },
+      {
+        "neighborhood_name": "LoDo (Lower Downtown)",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 47,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 40,
+        "local_tip": "Walkable from Union Station, LoDo is packed with historic buildings, breweries, restaurants, and Coors Field. Perfect for an evening out."
+      },
+      {
+        "neighborhood_name": "RiNo Art District (River North)",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 33,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$45-65",
+        "rideshare_time_mins": 35,
+        "local_tip": "Take the A-Line to 38th & Blake station. RiNo is famous for its vibrant street art, galleries, and craft breweries. Explore on foot!"
+      },
+      {
+        "neighborhood_name": "Capitol Hill",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 58,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$55-75",
+        "rideshare_time_mins": 45,
+        "local_tip": "From Union Station, take a short bus or light rail ride. Visit the Colorado State Capitol building and explore the historic mansions and independent shops."
+      },
+      {
+        "neighborhood_name": "Cherry Creek North",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$60-80",
+        "rideshare_time_mins": 50,
+        "local_tip": "This upscale neighborhood is known for its high-end shopping, dining, and art galleries. It's a bit further out, so transit takes longer."
+      },
+      {
+        "neighborhood_name": "Denver Art Museum / Civic Center Park",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 53,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$55-75",
+        "rideshare_time_mins": 45,
+        "local_tip": "From Union Station, take a short light rail ride (D, F, H lines) to Civic Center. Enjoy the unique architecture of the DAM and relax in the park."
+      },
+      {
+        "neighborhood_name": "16th Street Mall",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 40,
+        "local_tip": "The free MallRide shuttle runs the entire length of the 16th Street Mall, starting right outside Union Station. Great for shopping and people-watching."
+      },
+      {
+        "neighborhood_name": "Denver Zoo / City Park",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 55,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 45,
+        "local_tip": "Take the A-Line to 38th & Blake, then transfer to a bus. City Park offers beautiful views of the Denver skyline and mountains, perfect for a picnic."
+      },
+      {
+        "neighborhood_name": "Highlands",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 40,
+        "local_tip": "From Union Station, a short bus ride will get you to this trendy neighborhood known for its Victorian homes, boutique shops, and diverse restaurants with great city views."
+      },
+      {
+        "neighborhood_name": "South Broadway (SoBo)",
+        "transit_cost": "$10.75",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$55-75",
+        "rideshare_time_mins": 45,
+        "local_tip": "Take the A-Line to Union Station, then transfer to a light rail or bus. SoBo is a hub for antique shops, vintage stores, music venues, and unique eateries."
+      }
+    ]
+  },
+  {
+    "airport_code": "ORD",
+    "city_name": "Chicago",
+    "routes": [
+      {
+        "neighborhood_name": "The Loop (Millennium Park, Art Institute, Willis Tower)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$45-65",
+        "rideshare_time_mins": 45,
+        "local_tip": "The CTA Blue Line is the most direct and cost-effective way to reach the heart of downtown. Exit at Clark/Lake for northern Loop, Monroe or Jackson for central Loop attractions."
+      },
+      {
+        "neighborhood_name": "Magnificent Mile (Shopping, Water Tower)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 50,
+        "local_tip": "Take the Blue Line to Clark/Lake, then transfer to the Red Line northbound to Chicago or Grand. Alternatively, a longer walk from the Blue Line stops like Washington or Monroe."
+      },
+      {
+        "neighborhood_name": "Navy Pier",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$50-75",
+        "rideshare_time_mins": 55,
+        "local_tip": "Blue Line to Clark/Lake, then catch a bus like the #29, #65, or #66 directly to Navy Pier. It's a bit of a journey but scenic."
+      },
+      {
+        "neighborhood_name": "River North (Restaurants, Galleries)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$45-65",
+        "rideshare_time_mins": 45,
+        "local_tip": "Blue Line to Clark/Lake, then a short walk east into River North, or transfer to the Brown/Purple Line for one stop to Merchandise Mart."
+      },
+      {
+        "neighborhood_name": "Lincoln Park (Zoo, Conservatory)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$55-80",
+        "rideshare_time_mins": 55,
+        "local_tip": "Take the Blue Line to Clark/Lake, then transfer to the Brown Line northbound. Armitage or Fullerton stops are good for Lincoln Park."
+      },
+      {
+        "neighborhood_name": "Wicker Park/Bucktown",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$35-55",
+        "rideshare_time_mins": 30,
+        "local_tip": "The Blue Line is perfect for Wicker Park/Bucktown. Exit at Damen, Western, or Division for the heart of the neighborhood."
+      },
+      {
+        "neighborhood_name": "West Loop (Restaurant Row)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$40-60",
+        "rideshare_time_mins": 35,
+        "local_tip": "The Blue Line is very convenient for the West Loop. Exit at Clinton or UIC-Halsted, depending on your exact destination."
+      },
+      {
+        "neighborhood_name": "Museum Campus (Field Museum, Shedd Aquarium, Adler Planetarium)",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$50-75",
+        "rideshare_time_mins": 50,
+        "local_tip": "Blue Line to Monroe or Jackson, then catch a southbound bus like the #146 or #130 directly to Museum Campus. Walking from the Loop is also an option if you enjoy a stroll."
+      },
+      {
+        "neighborhood_name": "Streeterville",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$50-70",
+        "rideshare_time_mins": 50,
+        "local_tip": "Blue Line to Clark/Lake, then Red Line to Grand or Chicago, followed by a walk east. Alternatively, from the Loop Blue Line stops, several buses go east towards Streeterville."
+      },
+      {
+        "neighborhood_name": "Gold Coast",
+        "transit_cost": "$5.00",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 0,
+        "rideshare_cost": "$55-80",
+        "rideshare_time_mins": 55,
+        "local_tip": "Take the Blue Line to Clark/Lake, then transfer to the Red Line northbound to Chicago or Clark/Division for the Gold Coast."
+      }
+    ]
+  },
+  {
+    "airport_code": "MCO",
+    "city_name": "Orlando",
+    "routes": [
+      {
+        "neighborhood_name": "Walt Disney World (Magic Kingdom Area)",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 120,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$40-$60",
+        "rideshare_time_mins": 40,
+        "local_tip": "Public transit to Disney is very time-consuming and requires multiple transfers. A rideshare or dedicated shuttle service is highly recommended for convenience and speed."
+      },
+      {
+        "neighborhood_name": "Universal Orlando Resort",
+        "transit_cost": "$2.00-$4.00",
+        "transit_time_mins": 90,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$30-$50",
+        "rideshare_time_mins": 35,
+        "local_tip": "LYNX bus 42 goes to International Drive, from where you can walk or take a short rideshare to Universal. Rideshare is significantly faster and more direct."
+      },
+      {
+        "neighborhood_name": "International Drive (ICON Park)",
+        "transit_cost": "$2.00",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$25-$40",
+        "rideshare_time_mins": 30,
+        "local_tip": "LYNX bus 42 offers a direct and affordable route to International Drive. It's a longer journey but a good budget option."
+      },
+      {
+        "neighborhood_name": "Downtown Orlando (Church Street Station)",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 80,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$25-$40",
+        "rideshare_time_mins": 30,
+        "local_tip": "Public transit to Downtown requires a transfer at Florida Mall. Rideshare is a quicker and more comfortable option for reaching the city center."
+      },
+      {
+        "neighborhood_name": "SeaWorld Orlando",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 90,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$25-$45",
+        "rideshare_time_mins": 30,
+        "local_tip": "Public transit involves a transfer and can be lengthy. Rideshare offers a direct and much faster journey to SeaWorld."
+      },
+      {
+        "neighborhood_name": "Kissimmee (Old Town)",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 115,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$35-$55",
+        "rideshare_time_mins": 45,
+        "local_tip": "Kissimmee is further south, making public transit a very long journey with transfers. Rideshare is highly recommended for speed and convenience."
+      },
+      {
+        "neighborhood_name": "Disney Springs (Lake Buena Vista)",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 95,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$30-$50",
+        "rideshare_time_mins": 35,
+        "local_tip": "Similar to other Disney areas, public transit is an option but takes significantly longer due to transfers. Rideshare is preferred for a quicker trip."
+      },
+      {
+        "neighborhood_name": "Winter Park (Park Avenue)",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 95,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$30-$50",
+        "rideshare_time_mins": 35,
+        "local_tip": "Winter Park is a bit further north. Public transit involves transfers and a longer travel time. Rideshare is a much faster and more direct option."
+      },
+      {
+        "neighborhood_name": "Orlando Vineland Premium Outlets",
+        "transit_cost": "$4.00",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$25-$40",
+        "rideshare_time_mins": 30,
+        "local_tip": "Public transit is feasible but involves a transfer. Rideshare is more convenient, especially if you plan on shopping and have bags."
+      },
+      {
+        "neighborhood_name": "Orlando International Premium Outlets",
+        "transit_cost": "$2.00",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 5,
+        "rideshare_cost": "$25-$40",
+        "rideshare_time_mins": 30,
+        "local_tip": "LYNX bus 42 goes directly to International Drive where these outlets are located, making it a viable budget option. Rideshare is faster."
+      }
+    ]
+  },
+  {
+    "airport_code": "LAS",
+    "city_name": "Las Vegas",
+    "routes": [
+      {
+        "neighborhood_name": "Central Strip (e.g., Bellagio, Caesars Palace)",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "For a budget-friendly option, the RTC bus is viable, but rideshares offer direct convenience, especially with luggage. Consider a shared airport shuttle for a middle ground."
+      },
+      {
+        "neighborhood_name": "South Strip (e.g., Mandalay Bay, Luxor)",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$15-25",
+        "rideshare_time_mins": 15,
+        "local_tip": "The South Strip is relatively close to the airport, making both bus and rideshare quick options. The 109 bus is quite direct."
+      },
+      {
+        "neighborhood_name": "North Strip (e.g., Resorts World, Circus Circus)",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "The North Strip is further from the airport. While public transit is an option, a rideshare or taxi will save you considerable time and walking."
+      },
+      {
+        "neighborhood_name": "Downtown Las Vegas (Fremont Street Experience)",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$30-45",
+        "rideshare_time_mins": 25,
+        "local_tip": "The WAX bus is a surprisingly efficient and affordable way to get to Downtown. It has dedicated stops near Fremont Street."
+      },
+      {
+        "neighborhood_name": "Arts District",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$25-40",
+        "rideshare_time_mins": 25,
+        "local_tip": "The Arts District is best reached by rideshare for convenience. If using transit, take the WAX to Downtown and then a short rideshare or walk."
+      },
+      {
+        "neighborhood_name": "Allegiant Stadium",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "Allegiant Stadium is quite walkable from the South Strip. On event days, rideshare prices surge, so consider walking from a nearby hotel or using the bus."
+      },
+      {
+        "neighborhood_name": "T-Mobile Arena",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "T-Mobile Arena is easily accessible from the Central/South Strip. Rideshare is quickest, but walking from a nearby bus stop is feasible."
+      },
+      {
+        "neighborhood_name": "Las Vegas Convention Center (LVCC)",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 55,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-35",
+        "rideshare_time_mins": 20,
+        "local_tip": "For the Convention Center, rideshare is often preferred for directness. If using transit, factor in potential transfers and walking, especially with luggage."
+      },
+      {
+        "neighborhood_name": "Area15",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "Area15 is a bit off the main Strip. Rideshare is the most convenient way to get there directly. Public transit involves transfers and walking."
+      },
+      {
+        "neighborhood_name": "The LINQ Promenade / High Roller",
+        "transit_cost": "$4 (2-hour pass)",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "The LINQ Promenade is centrally located on the Strip. Both bus and rideshare are good options, with rideshare being faster and more direct."
+      }
+    ]
+  },
+  {
+    "airport_code": "CLT",
+    "city_name": "Charlotte",
+    "routes": [
+      {
+        "neighborhood_name": "Uptown Charlotte",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 30,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "Uptown is the heart of Charlotte, home to museums, sports arenas, and dining. It's very walkable once you arrive at the transit center."
+      },
+      {
+        "neighborhood_name": "South End",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "Explore the vibrant South End for breweries, unique shops, and the popular Rail Trail. The LYNX Blue Line makes getting around easy."
+      },
+      {
+        "neighborhood_name": "NoDa (North Davidson)",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$30-40",
+        "rideshare_time_mins": 30,
+        "local_tip": "Charlotte's arts and entertainment district, NoDa offers live music, art galleries, and eclectic dining. Take the Blue Line for direct access."
+      },
+      {
+        "neighborhood_name": "Plaza Midwood",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "Known for its bohemian vibe, independent boutiques, and diverse restaurants and bars. It's a great spot for unique finds."
+      },
+      {
+        "neighborhood_name": "Camp North End",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "A redeveloped industrial site now a hub for art, food, and events. Check their website for current happenings and pop-ups."
+      },
+      {
+        "neighborhood_name": "Optimist Hall",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "A bustling food hall with a wide array of culinary options, from pizza to tacos to ice cream. Easily accessible via the Blue Line."
+      },
+      {
+        "neighborhood_name": "Historic Fourth Ward",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "Wander through the charming streets of this historic neighborhood, admiring the Victorian architecture. It's a peaceful escape right next to Uptown."
+      },
+      {
+        "neighborhood_name": "Freedom Park",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "Charlotte's premier urban park, perfect for a leisurely stroll, a picnic, or enjoying outdoor events. Features a beautiful lake and greenways."
+      },
+      {
+        "neighborhood_name": "Billy Graham Library",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 65,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$15-25",
+        "rideshare_time_mins": 12,
+        "local_tip": "Located very close to the airport, this attraction offers a look into the life and legacy of Billy Graham. Rideshare is the most convenient option."
+      },
+      {
+        "neighborhood_name": "Dilworth",
+        "transit_cost": "$2.20",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 3,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "A beautiful, historic neighborhood known for its tree-lined streets, grand homes, and upscale dining along East Boulevard."
+      }
+    ]
+  },
+  {
+    "airport_code": "MIA",
+    "city_name": "Miami",
+    "routes": [
+      {
+        "neighborhood_name": "South Beach (Ocean Drive/Lincoln Road)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 55,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$30-45",
+        "rideshare_time_mins": 25,
+        "local_tip": "Take the Airport Flyer (Route 150) bus directly from the MIA Mover station for the most convenient public transit to South Beach."
+      },
+      {
+        "neighborhood_name": "Downtown Miami (Bayfront Park/Bayside Marketplace)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 30,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 18,
+        "local_tip": "Once in Downtown, use the free Metromover elevated train to navigate between attractions like Bayside Marketplace, FTX Arena, and museums."
+      },
+      {
+        "neighborhood_name": "Brickell (Brickell City Centre)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 35,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "Brickell is Miami's financial district with a vibrant nightlife and upscale dining. The Metromover also serves this area."
+      },
+      {
+        "neighborhood_name": "Wynwood Walls",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "Take the Metrorail Orange Line to Historic Overtown/Lyric Theatre station, then it's a 15-20 minute walk or a short rideshare to the heart of Wynwood."
+      },
+      {
+        "neighborhood_name": "Little Havana (Calle Ocho)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 55,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "From Brickell Metrorail station, take the Route 8 bus directly along Calle Ocho. Don't miss the Domino Park and authentic Cuban coffee."
+      },
+      {
+        "neighborhood_name": "Coconut Grove (CocoWalk)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "The Metrorail Orange Line takes you directly to Coconut Grove Station, a short walk from CocoWalk and the bayfront parks."
+      },
+      {
+        "neighborhood_name": "Coral Gables (Miracle Mile)",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$20-30",
+        "rideshare_time_mins": 20,
+        "local_tip": "From Douglas Road or University Metrorail stations, you can often catch the free Coral Gables Trolley to reach Miracle Mile and other attractions."
+      },
+      {
+        "neighborhood_name": "Design District",
+        "transit_cost": "$2.25",
+        "transit_time_mins": 55,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$25-35",
+        "rideshare_time_mins": 25,
+        "local_tip": "Similar to Wynwood, take the Metrorail Orange Line to Historic Overtown/Lyric Theatre station, then a short rideshare or a longer walk to this luxury shopping and art district."
+      },
+      {
+        "neighborhood_name": "Bal Harbour Shops",
+        "transit_cost": "$4.50",
+        "transit_time_mins": 90,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$40-60",
+        "rideshare_time_mins": 45,
+        "local_tip": "Public transit to Bal Harbour involves multiple transfers and a long ride. For a more comfortable and quicker journey to this upscale shopping destination, a rideshare is recommended."
+      },
+      {
+        "neighborhood_name": "Miami Seaquarium",
+        "transit_cost": "$4.50",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$30-45",
+        "rideshare_time_mins": 30,
+        "local_tip": "Take the Metrorail Orange Line to Brickell Station, then transfer to Metrobus Route 102 (Key Biscayne Circulator). Check the bus schedule as service frequency can vary."
+      }
+    ]
+  },
+  {
+    "airport_code": "SEA",
+    "city_name": "Seattle",
+    "routes": [
+      {
+        "neighborhood_name": "Downtown Seattle (Pike Place Market)",
+        "transit_cost": "$3.00",
+        "transit_time_mins": 45,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$45-55",
+        "rideshare_time_mins": 35,
+        "local_tip": "The Link Light Rail is very convenient and avoids downtown traffic. Westlake Station is closest to Pike Place Market."
+      },
+      {
+        "neighborhood_name": "Capitol Hill",
+        "transit_cost": "$3.25",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$50-60",
+        "rideshare_time_mins": 40,
+        "local_tip": "Capitol Hill Station is centrally located, making the Link Light Rail an excellent option for this vibrant neighborhood."
+      },
+      {
+        "neighborhood_name": "Queen Anne (Kerry Park)",
+        "transit_cost": "$5.75",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$50-65",
+        "rideshare_time_mins": 40,
+        "local_tip": "Public transit requires a transfer and can be slower. Rideshare is often more direct, especially to Kerry Park's viewpoint."
+      },
+      {
+        "neighborhood_name": "South Lake Union (Amazon Spheres)",
+        "transit_cost": "$5.75",
+        "transit_time_mins": 60,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$45-55",
+        "rideshare_time_mins": 35,
+        "local_tip": "The South Lake Union Streetcar is fun for getting around the neighborhood, but rideshare is faster from the airport."
+      },
+      {
+        "neighborhood_name": "Pioneer Square",
+        "transit_cost": "$3.00",
+        "transit_time_mins": 40,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$40-50",
+        "rideshare_time_mins": 30,
+        "local_tip": "Pioneer Square Station is right in the heart of the historic district, making the Link Light Rail very convenient."
+      },
+      {
+        "neighborhood_name": "Belltown",
+        "transit_cost": "$3.00",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$45-55",
+        "rideshare_time_mins": 35,
+        "local_tip": "Belltown is a short walk from Westlake Station. Consider a rideshare if you have heavy luggage or prefer a direct drop-off."
+      },
+      {
+        "neighborhood_name": "Fremont (Fremont Troll)",
+        "transit_cost": "$6.00",
+        "transit_time_mins": 70,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$55-70",
+        "rideshare_time_mins": 45,
+        "local_tip": "Fremont is further north and requires a bus transfer. Rideshare is generally more convenient for this quirky neighborhood."
+      },
+      {
+        "neighborhood_name": "Ballard (Ballard Locks)",
+        "transit_cost": "$5.75",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$55-70",
+        "rideshare_time_mins": 45,
+        "local_tip": "Ballard is a popular destination but involves a longer bus ride after the Link. Rideshare offers a more direct route."
+      },
+      {
+        "neighborhood_name": "University District (University of Washington)",
+        "transit_cost": "$3.25",
+        "transit_time_mins": 50,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$50-60",
+        "rideshare_time_mins": 40,
+        "local_tip": "The Link Light Rail is highly recommended for the U District, with the station conveniently located on the UW campus."
+      },
+      {
+        "neighborhood_name": "West Seattle (Alki Beach)",
+        "transit_cost": "$5.75",
+        "transit_time_mins": 75,
+        "walk_to_transit_mins": 7,
+        "rideshare_cost": "$50-65",
+        "rideshare_time_mins": 40,
+        "local_tip": "Alki Beach is a beautiful spot but requires a bus transfer. Rideshare is often preferred for a quicker, more direct trip."
+      }
+    ]
+  }
+]
