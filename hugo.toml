@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://fancy-kheer-fad2bb.netlify.app/'
 locale = 'en-us'
 title = 'TransitLite: Smart Airport Transfers'
 theme = "ananke"
