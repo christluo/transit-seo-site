@@ -1,10 +1,7 @@
-{{ printf "" | safeHTML }}
+{{- printf "" | safeHTML }}
 
-  {{ range .Pages }}
+  {{- range site.Pages }}
   
-    {{ .Permalink }}{{ if not .Lastmod.IsZero }}
-    {{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}{{ end }}{{ with .Sitemap.ChangeFreq }}
-    {{ . }}{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
-    {{ .Sitemap.Priority }}{{ end }}
+    {{ .Permalink }}
   
-  {{ end }}
+  {{- end }}
