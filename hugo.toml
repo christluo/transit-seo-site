@@ -1,4 +1,4 @@
-baseURL = '[https://www.transitlite.com/](https://www.transitlite.com/)'
+baseURL = 'https://www.transitlite.com/'
 locale = 'en-us'
 title = 'TransitLite: Smart Airport Transfers'
 theme = "ananke"
